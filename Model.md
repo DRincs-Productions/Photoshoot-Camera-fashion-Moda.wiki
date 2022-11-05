@@ -1,1 +1,8 @@
 [Bombshell Poses and Expressions](https://www.daz3d.com/bombshell-poses-and-expressions)
+[Catwalk Fun Poses for Genesis 8 Female](https://www.daz3d.com/catwalk-fun-poses-for-genesis-8-female)
+[Tricycle Pinup](https://www.renderosity.com/rr/mod/bcs/tricycle-pinup/124445)
+[Well Heeled Poses for Genesis 3 and 8 Female](https://www.daz3d.com/well-heeled-poses-for-genesis-3-and-8-female)
+[DMs Get Framed](https://www.renderosity.com/rr/mod/bcs/dms-get-framed/138497)
+
+
+
