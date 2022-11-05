@@ -4,6 +4,6 @@
 [Well Heeled Poses for Genesis 3 and 8 Female](https://www.daz3d.com/well-heeled-poses-for-genesis-3-and-8-female)
 [DMs Get Framed](https://www.renderosity.com/rr/mod/bcs/dms-get-framed/138497)
 [Z Gentle Euphoria Cloth and Poses for Genesis 3 and 8 Female](https://www.daz3d.com/z-gentle-euphoria-cloth-and-poses-for-genesis-3-and-8-female)
-
+[Z Glam Magazine Cover](https://www.daz3d.com/z-glam-magazine-cover-pose-collection-for-genesis-8-and-81-female)
 
 
